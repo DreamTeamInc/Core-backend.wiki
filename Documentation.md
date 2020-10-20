@@ -22,7 +22,7 @@ headers: ?
 | password | *string* |
 | company | *string* |
 | position | *string* |
-| sex | *int* |
+| sex | *int* (1, ```м```), (2, ```ж```)|
 | is_su | *string* (```YYYY```-```MM```-```DD```)|
 | created_date | *date* |
 
