@@ -22,7 +22,7 @@ headers: ?
 | password | *string* |
 | company | *string* |
 | position | *string* |
-| sex | *int* (1, ```м```) или (2, ```ж```)|
+| sex | *int* (```1``` - мужской, ```2``` - женский)|
 | is_su | *date* (```YYYY```-```MM```-```DD```)|
 | created_date | *date* |
 
@@ -48,7 +48,7 @@ headers: ?
 | password | *string* |
 | company | *string* |
 | position | *string* |
-| sex | *int* (1, ```м```) или (2, ```ж```)|
+| sex | *int* (```1``` - мужской, ```2``` - женский)|
 | is_su | *date* (```YYYY```-```MM```-```DD```)|
 | created_date | *date* |
 
@@ -74,7 +74,7 @@ body:
 | password | *string* |
 | company | *string* |
 | position | *string* |
-| sex | *int* (1, ```м```) или (2, ```ж```)|
+| sex | *int* (```1``` - мужской, ```2``` - женский)|
 | is_su | *date* (```YYYY```-```MM```-```DD```)|
 | created_date | *date* |
 
@@ -102,7 +102,7 @@ body:
 | password | *string* |
 | company | *string* |
 | position | *string* |
-| sex | *int* (1, ```м```) или (2, ```ж```)|
+| sex | *int* (```1``` - мужской, ```2``` - женский)|
 | is_su | *date* (```YYYY```-```MM```-```DD```)|
 | created_date | *date* |
 
