@@ -2,10 +2,8 @@
 https://github.com/DreamTeamInc/Core
 
 ## Запросы
-/users
 
-Получить всех пользователей
-### Вход - /public/login
+### Получить всех пользователей - /users
 
 method: ```GET```
 
