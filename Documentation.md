@@ -1,4 +1,5 @@
-# Документация сервера к проекту  ### https://github.com/DreamTeamInc/Core
+# Документация сервера к проекту Core:
+Ссылка на репрезиторий https://github.com/DreamTeamInc/Core
 
 ## Запросы
 
