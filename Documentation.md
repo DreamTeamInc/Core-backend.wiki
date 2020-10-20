@@ -1,9 +1,33 @@
 # Документация сервера к проекту в репрезитории Core
 
 ## Запросы
-/addresses
-Получить все адреса
-В ответе будут содержаться идентификаторы адресов (зданий) университета
+/users
+Получить всех пользователей
+### Вход - /public/login
+
+method: ```GET```
+
+headers: ?
+
+Возращаемые данные:
+
+| key      | type     |
+|----------|----------|
+| id | *int* |
+| first_name | *string* |
+| second_name | *string* |
+| patronymic | *string* |
+| birth_date | *date* |
+| email | *string* |
+| password | *string* |
+| company | *string* |
+| position | *string* |
+| sex | *int* |
+| is_su | *string* (```YYYY```-```MM```-```DD```)|
+| created_date | *date* |
+
+
+---------------------------------
 
 /addresses/' + oid + '/classrooms'
 Получить все кабинеты по адресу В ответе будут содержаться идентификаторы кабинетов
