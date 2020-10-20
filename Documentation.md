@@ -17,13 +17,13 @@ headers: ?
 | first_name | *string* |
 | second_name | *string* |
 | patronymic | *string* |
-| birth_date | *date* |
+| birth_date | *date* (```YYYY```-```MM```-```DD```)|
 | email | *string* |
 | password | *string* |
 | company | *string* |
 | position | *string* |
 | sex | *int* (1, ```м```) или (2, ```ж```)|
-| is_su | *string* (```YYYY```-```MM```-```DD```)|
+| is_su | *date* (```YYYY```-```MM```-```DD```)|
 | created_date | *date* |
 
 
