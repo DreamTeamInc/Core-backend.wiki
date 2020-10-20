@@ -3,6 +3,7 @@ https://github.com/DreamTeamInc/Core
 
 ## Запросы
 /users
+
 Получить всех пользователей
 ### Вход - /public/login
 
