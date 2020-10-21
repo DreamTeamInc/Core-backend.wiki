@@ -28,8 +28,8 @@ headers:
 | company | *string* |
 | position | *string* |
 | sex | *int* (```1``` - мужской, ```2``` - женский)|
-| is_su | *date* (```YYYY```-```MM```-```DD```)|
-| created_date | *date* |
+| is_su | *bool* |
+| created_date | *date* (```YYYY```-```MM```-```DD```) |
 
 
 ---------------------------------
@@ -54,8 +54,8 @@ headers: ?
 | company | *string* |
 | position | *string* |
 | sex | *int* (```1``` - мужской, ```2``` - женский)|
-| is_su | *date* (```YYYY```-```MM```-```DD```)|
-| created_date | *date* |
+| is_su | *bool* |
+| created_date | *date* (```YYYY```-```MM```-```DD```) |
 
 
 ---------------------------------
@@ -80,8 +80,8 @@ body:
 | company | *string* |
 | position | *string* |
 | sex | *int* (```1``` - мужской, ```2``` - женский)|
-| is_su | *date* (```YYYY```-```MM```-```DD```)|
-| created_date | *date* |
+| is_su | *bool* |
+| created_date | *date* (```YYYY```-```MM```-```DD```) |
 
 Возвращаемых данных нет
 
@@ -108,8 +108,8 @@ body:
 | company | *string* |
 | position | *string* |
 | sex | *int* (```1``` - мужской, ```2``` - женский)|
-| is_su | *date* (```YYYY```-```MM```-```DD```)|
-| created_date | *date* |
+| is_su | *bool* |
+| created_date | *date* (```YYYY```-```MM```-```DD```) |
 
 Возвращаемых данных нет
 
