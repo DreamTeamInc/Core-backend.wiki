@@ -7,7 +7,12 @@
 
 method: ```GET```
 
-headers: ?
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
 
 Возращаемые данные:
 
