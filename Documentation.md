@@ -38,7 +38,12 @@ headers:
 
 method: ```GET```
 
-headers: ?
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
 
 Возращаемые данные:
 
@@ -64,7 +69,12 @@ headers: ?
 
 method: ```PUT```
 
-headers: ?
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
 
 body:
 
@@ -92,7 +102,12 @@ body:
 
 method: ```POST```
 
-headers: ?
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
 
 body:
 
@@ -120,7 +135,12 @@ body:
 
 method: ```DELETE```
 
-headers: ?
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
 
 body: 
 
