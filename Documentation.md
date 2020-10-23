@@ -5,6 +5,35 @@
 
 ### Вход - /auth
 
+method: ```GET```
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
+
+Возращаемые данные:
+
+| key      | type     |
+|----------|----------|
+| isAuthorized  | *bool* |
+| id | *int* |
+| first_name | *string* |
+| second_name | *string* |
+| patronymic | *string* |
+| birth_date | *date* (```YYYY```-```MM```-```DD```)|
+| email | *string* |
+| password | *string* |
+| company | *string* |
+| position | *string* |
+| sex | *int* (```1``` - мужской, ```2``` - женский)|
+| is_su | *bool* |
+| created_date | *date* (```YYYY```-```MM```-```DD```) |
+
+---------------------------------
+
+### Вход - /auth
+
 method: ```POST```
 
 body: 
@@ -18,8 +47,31 @@ body:
 
 | key   | value            |
 |-------|------------------|
+| isAuthorized  | *bool* |
 | id  | *int* |
-| token | *string*         |
+| first_name | *string* |
+| second_name | *string* |
+| patronymic | *string* |
+| birth_date | *date* (```YYYY```-```MM```-```DD```)|
+| email | *string* |
+| password | *string* |
+| company | *string* |
+| position | *string* |
+| sex | *int* (```1``` - мужской, ```2``` - женский)|
+
+
+---------------------------------
+
+
+### Выход - /auth
+
+method: ```DELETE```
+
+Возращаемые данные:
+
+| key      | type     |
+|----------|----------|
+| isAuthorized  | *bool* |
 
 ---------------------------------
 
