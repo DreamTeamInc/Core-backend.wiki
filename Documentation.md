@@ -3,7 +3,7 @@
 
 ## Запросы (адрес хоста: https://code-backend.herokuapp.com/)
 
-### Вход - /auth
+### Авторизован ли - /auth
 
 method: ```GET```
 
