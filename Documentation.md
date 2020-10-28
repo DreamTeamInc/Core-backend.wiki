@@ -101,6 +101,42 @@ body:
 
 -------------------------------------
 
+### Поставить лайк маске - /photo/{photo_id}/like_mask/{mask_id}
+
+method: ```PUT```
+
+Возращаемые данные:
+
+| key      | type     |
+|----------|----------|
+| likes  | *int* |
+
+---------------------------------
+
+### Убрать лайк у маски - /photo/{photo_id}/dislike_mask/{mask_id}
+
+method: ```PUT```
+
+Возращаемые данные:
+
+| key      | type     |
+|----------|----------|
+| likes  | *int* |
+
+---------------------------------
+
+### Получить все маски у фотки - /photo/{photo_id}/masks
+
+method: ```GET```
+
+Возращаемые данные:
+
+| key      | type     |
+|----------|----------|
+| masks  | *[mask1, mask2, ...]* (mask1: id, classification_path, path, likes, user, photo, model |
+
+---------------------------------
+
 ### Получить все скважины - /wells/all
 
 method: ```GET```
