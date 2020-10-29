@@ -1,3 +1,8 @@
+# Документация сервера к проекту Core:
+Ссылка на репрезиторий https://github.com/DreamTeamInc/Core
+
+## Запросы (адрес хоста: https://code-backend.herokuapp.com/)
+
 ### Получить всех пользователей (без пароля) - /users/all
 
 method: ```GET```
