@@ -7,6 +7,8 @@
 
 method: ```GET```
 
+headers:
+
 | key           | value              |
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
@@ -105,6 +107,12 @@ body:
 
 method: ```PUT```
 
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
 Возращаемые данные:
 
 | key      | type     |
@@ -117,6 +125,12 @@ method: ```PUT```
 
 method: ```PUT```
 
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
 Возращаемые данные:
 
 | key      | type     |
@@ -128,6 +142,12 @@ method: ```PUT```
 ### Получить все маски у фотки - /photo/{photo_id}/masks
 
 method: ```GET```
+
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
 
 Возращаемые данные:
 
@@ -206,6 +226,7 @@ headers:
 | key           | value              |
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
+
 | id | *int* |
 | photo_path | *string* |
 | well | *string* |
@@ -255,6 +276,11 @@ headers:
 | key           | value              |
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
+
+Возвращаемые данные:
+
+| key      | type     |
+|----------|----------|
 | id | *int* |
 | photo_path | *string* |
 | well | *string* |
@@ -276,6 +302,11 @@ headers:
 | key           | value              |
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
+
+body:
+
+| key      | type     |
+|----------|----------|
 | id | *int* |
 | classification_path | *string* |
 | path (путь к фотке) | *string* |
@@ -324,6 +355,11 @@ headers:
 | key           | value              |
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
+
+Возвращаемые данные:
+
+| key      | type     |
+|----------|----------|
 | id | *int* |
 | photo_path | *string* |
 | well | *string* |
@@ -345,6 +381,11 @@ headers:
 | key           | value              |
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
+
+body:
+
+| key      | type     |
+|----------|----------|
 | id | *int* |
 | is_default | *bool* |
 | name | *string* |
@@ -387,6 +428,11 @@ headers:
 | key           | value              |
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
+
+Возвращаемые данные:
+
+| key      | type     |
+|----------|----------|
 | id | *int* |
 | is_default | *bool* |
 | name | *string* |
