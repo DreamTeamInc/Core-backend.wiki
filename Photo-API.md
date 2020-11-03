@@ -15,7 +15,7 @@ headers:
 | photo_path | *string* |
 | well | *string* |
 | depth | *string* |
-| location | *date* (```YYYY```-```MM```-```DD```)|
+| location | *string* |
 | kind | *int* (```1``` - дневной свет, ```2``` - ультрафиолет)|
 | user | *int* (id юзера)|
 
