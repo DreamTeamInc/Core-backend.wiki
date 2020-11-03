@@ -17,7 +17,7 @@ headers:
 
 | key      | type     |
 |----------|----------|
-| masks  | *[mask1, mask2, ...]* (mask1: id, classification_path, path, likes, user, photo, model |
+| masks  | *[mask1, mask2, ...]* (mask1: id, classification_path, path, likes, user, photo, model) |
 
 ---------------------------------
 
