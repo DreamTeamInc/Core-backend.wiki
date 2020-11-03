@@ -17,7 +17,6 @@ body:
 
 | key      | type     |
 |----------|----------|
-| id | *int* |
 | is_default | *bool* |
 | name | *string* |
 | user | *int* (id юзера)|
