@@ -18,7 +18,7 @@ headers:
 
 | key      | type     |
 |----------|----------|
-| wells | *[well1, well2, well3...]* |
+| well | *[well1, well2, well3...]* |
 
 
 ---------------------------------
