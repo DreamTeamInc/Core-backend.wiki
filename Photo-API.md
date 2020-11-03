@@ -12,7 +12,6 @@ headers:
 | key           | value              |
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
-
 | id | *int* |
 | photo_path | *string* |
 | well | *string* |
