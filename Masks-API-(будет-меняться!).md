@@ -35,7 +35,6 @@ body:
 
 | key      | type     |
 |----------|----------|
-| id | *int* |
 | classification_path | *string* |
 | path (путь к фотке) | *string* |
 | likes | *int* |
@@ -89,12 +88,12 @@ headers:
 | key      | type     |
 |----------|----------|
 | id | *int* |
-| photo_path | *string* |
-| well | *string* |
-| depth | *string* |
-| location | *date* (```YYYY```-```MM```-```DD```)|
-| kind | *int* (```1``` - дневной свет, ```2``` - ультрафиолет)|
-| user | *int* (id юзера)|
+| classification_path | *string* |
+| path (путь к фотке) | *string* |
+| likes | *int* |
+| user | *int* (id юзера) |
+| photo | *int* (id фото) |
+| model | *[model_id1, model_id2, ...]* (id моделей в которых есть эта маска)|
 
 (при удалении - статус  204 No Content)
 
