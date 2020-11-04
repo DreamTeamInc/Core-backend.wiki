@@ -26,6 +26,8 @@ body:
 | is_default | *bool* |
 | name | *string* |
 | user | *int* (id юзера)|
+| is_active | *bool* |
+| kind | *int* (```1``` - дневной свет, ```2``` - ультрафиолет)|
 
 
 Возращаемые данные: (статус 201 или ошибка)
@@ -52,6 +54,8 @@ headers:
 | is_default | *bool* |
 | name | *string* |
 | user | *int* (id юзера)|
+| is_active | *bool* |
+| kind | *int* (```1``` - дневной свет, ```2``` - ультрафиолет)|
 
 ---------------------------------
 
@@ -73,6 +77,8 @@ headers:
 | is_default | *bool* |
 | name | *string* |
 | user | *int* (id юзера)|
+| is_active | *bool* |
+| kind | *int* (```1``` - дневной свет, ```2``` - ультрафиолет)|
 
 (при удалении - статус  204 No Content)
 
