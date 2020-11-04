@@ -3,6 +3,9 @@
 
 ## Запросы (адрес хоста: https://code-backend.herokuapp.com/)
 
+# ГРЯДУТ ИЗМЕНЕНИЯ!!! 
+Вместо ```photo_path``` будет ```photo``` и в нём будет хранится байтовая строка, создавать надо через multipart/formdata шото такое ну Дима ты уже делал. При GET буду возвращать пока не знаю что наверное смогу прям фотку а не байтовую строку, как получится
+
 ### Создать фотку - /photo/create
 
 method: ```POST```
@@ -12,7 +15,7 @@ headers:
 | key           | value              |
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
-| photo_path | *string* |
+| photo | *string* |
 | well | *string* |
 | depth | *int* |
 | location | *string* |
@@ -42,7 +45,7 @@ headers:
 | key      | type     |
 |----------|----------|
 | id | *int* |
-| photo_path | *string* |
+| photo | *string* |
 | well | *string* |
 | depth | *int* |
 | location | *string* |
@@ -66,7 +69,7 @@ headers:
 | key      | type     |
 |----------|----------|
 | id | *int* |
-| photo_path | *string* |
+| photo | *string* |
 | well | *string* |
 | depth | *int* |
 | location | *string* |
