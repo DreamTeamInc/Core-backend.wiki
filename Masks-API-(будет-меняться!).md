@@ -35,8 +35,8 @@ body:
 
 | key      | type     |
 |----------|----------|
-| classification_path | *string* |
-| path (путь к фотке) | *string* |
+| classification | *string* |
+| mask | *string* |
 | likes | *int* |
 | user | *int* (id юзера) |
 | photo | *int* (id фото) |
@@ -64,8 +64,8 @@ headers:
 | key      | type     |
 |----------|----------|
 | id | *int* |
-| classification_path | *string* |
-| path (путь к фотке) | *string* |
+| classification | *string* |
+| mask | *string* |
 | likes | *int* |
 | user | *int* (id юзера) |
 | photo | *int* (id фото) |
@@ -88,8 +88,8 @@ headers:
 | key      | type     |
 |----------|----------|
 | id | *int* |
-| classification_path | *string* |
-| path (путь к фотке) | *string* |
+| classification | *string* |
+| mask | *string* |
 | likes | *int* |
 | user | *int* (id юзера) |
 | photo | *int* (id фото) |
