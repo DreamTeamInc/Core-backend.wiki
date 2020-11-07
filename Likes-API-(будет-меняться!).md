@@ -4,10 +4,9 @@
 ## Запросы (адрес хоста: https://code-backend.herokuapp.com/)
 
 # ГРЯДУТ ИЗМЕНЕНИЯ!!! 
-Будет добавлено поле ```users_who_like``` - пользователи которые лайкнули эту фотку, ну пока не знаю какой endpoint будет
+У маски будет добавлено поле ```users_who_like``` - пользователи, которые лайкнули эту маску
 
-
-### Поставить лайк маске - /photo/{photo_id}/like_mask/{mask_id}
+### Поставить лайк маске - user/{user_id}/photo/{photo_id}/like_mask/{mask_id}
 
 method: ```PUT```
 
@@ -25,7 +24,7 @@ headers:
 
 ---------------------------------
 
-### Убрать лайк у маски - /photo/{photo_id}/dislike_mask/{mask_id}
+### Убрать лайк у маски - user/{user_id}/photo/{photo_id}/dislike_mask/{mask_id}
 
 method: ```PUT```
 
