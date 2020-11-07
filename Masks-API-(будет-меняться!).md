@@ -25,7 +25,7 @@ headers:
 | key      | type     |
 |----------|----------|
 | is_default | *bool* |
-|"mask_set" | [mask_id_1, mask_id_2, ...]   |
+| mask_set | [mask_id_1, mask_id_2, ...]   |
 | name | *string* |
 | user | *int* (id юзера)|
 | is_active | *bool* (всегда будет true!) |
