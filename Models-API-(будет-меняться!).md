@@ -34,7 +34,7 @@ body:
 | user | *int* (id юзера)|
 | is_active | *bool* |
 | kind | *int* (```1``` - дневной свет, ```2``` - ультрафиолет)|
-| mask_set | [mask_id_1, mask_id_2, ...]   |
+| mask_set | *[mask_id_1, mask_id_2, ...]*   |
 
 
 
@@ -64,7 +64,7 @@ headers:
 | name | *string* |
 | user | *int* (id юзера, ну пусть будет ахах)|
 | kind | *int* (```1``` - дневной свет, ```2``` - ультрафиолет)|
-| mask_set | [mask_id_1, mask_id_2, ...]   |
+| mask_set | *[mask_id_1, mask_id_2, ...]*   |
 
 
 (думаю надо создавать дефолтную модель при создании юзера, да?)
@@ -91,7 +91,7 @@ headers:
 | user | *int* (id юзера)|
 | is_active | *bool* |
 | kind | *int* (```1``` - дневной свет, ```2``` - ультрафиолет)|
-| mask_set | [mask_id_1, mask_id_2, ...]   |
+| mask_set | *[mask_id_1, mask_id_2, ...]*   |
 
 
 (при удалении - статус  204 No Content)
