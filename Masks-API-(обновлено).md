@@ -67,8 +67,8 @@ body:
 
 | key      | type     |
 |----------|----------|
-| classification | *string* (json в виде строки, сможешь сделать?)|
-| mask | *string* (массив в виде строки, тот же вопрос :) )|
+| classification | *string* (json в виде строки)|
+| mask | *string* (фотка маски в .png формате) )|
 | likes | *int* |
 | user | *int* (id юзера) |
 | photo | *int* (id фото) |
