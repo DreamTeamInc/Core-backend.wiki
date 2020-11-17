@@ -13,7 +13,7 @@
 
 - /user/{user_id}/mask/{mask_id}/remove
 
-method: ```GET```
+method: ```PUT```
 
 headers:
 
@@ -26,6 +26,7 @@ headers:
 
 | key      | type     |
 |----------|----------|
+| id | *int* |
 | is_default | *bool* |
 | mask_set | *[mask_id_1, mask_id_2, ...]*   |
 | name | *string* |
