@@ -3,9 +3,6 @@
 
 ## Запросы (адрес хоста: https://code-backend.herokuapp.com/)
 
-# ГРЯДУТ ИЗМЕНЕНИЯ!!! 
-У маски будет добавлено поле ```users_who_like``` - пользователи, которые лайкнули эту маску
-
 ### Поставить лайк маске - user/{user_id}/photo/{photo_id}/like_mask/{mask_id}
 
 method: ```PUT```
