@@ -3,9 +3,6 @@
 
 ## Запросы (адрес хоста: https://code-backend.herokuapp.com/)
 
-# ИЗМЕНЕНО
-Добавлен фильтр в photo/all
-
 ### Получить все фотки по 
 1. Месторождению: - /photo/locations/{location}
 2. Скважине /photo/wells/{well}
