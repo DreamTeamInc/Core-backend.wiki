@@ -12,6 +12,35 @@
 
 Возможно что-то ещё...
 
+
+### Получить активную модель - /get_active_model
+
+method: ```GET```
+
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
+
+Возращаемые данные: массив из моделей 
+
+| key      | type     |
+|----------|----------|
+| id | *int* |
+| is_default | *bool* |
+| is_active | *bool* |
+| name | *string* |
+| user | *int* |
+| kind | *int* (```1``` - дневной свет, ```2``` - ультрафиолет)|
+| mask_set | *[mask_id_1, mask_id_2, ...]*   |
+
+
+
+---------------------------------
+
+
 ### Создать модель - /model/create
 
 method: ```POST```
