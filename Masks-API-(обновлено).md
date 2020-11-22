@@ -23,6 +23,7 @@ headers:
 | key      | type     |
 |----------|----------|
 | classification | *string* (json в виде строки)|
+| photo | *{"locaton": ..., "well": ..., "depth": ...}* |
 | mask | *string* (фотка маски в .png формате) )|
 | likes | *int* |
 | user | *int* (id юзера) |
