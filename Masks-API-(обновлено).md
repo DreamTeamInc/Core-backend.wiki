@@ -10,6 +10,21 @@
 mask/create добавляет созданную uv маску в активную uv модель
 
 
+### Удалить все маски активной модели (ультрафиолетовой) - /user/{user_id}/delete_active_model_masks/
+
+method: ```DELETE```
+
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Bearer ```token``` |
+
+Возращаемые данные: {"message":"masks successfully deleted"}, статус 204 NO CONTENT
+
+---------------------------------
+
+
 ### Получить все маски активной модели (ультрафиолетовой) - /user/{user_id}/active_model/masks
 
 method: ```GET```
