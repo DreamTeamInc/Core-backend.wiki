@@ -14,6 +14,6 @@ headers:
 | Authorization | Bearer ```token``` |
 
 
-Возращаемые данные: {"message":"model has successfully retrained"}, status=HTTP_200_OK
+Возращаемые данные: {"message":"model has successfully retrained"}, status=HTTP_200_OK или же ошибки
 
 ---------------------------------
