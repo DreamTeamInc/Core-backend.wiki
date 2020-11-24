@@ -64,4 +64,6 @@ headers:
 | model | *[model_id_1, model_id_2, ...]* (id моделей в которых есть эта маска)|
 | users_who_like | *[user_id_1, user_id_2, ...]* (id юзеров которые лайкнули эту маску)|
 
+ИЛИ, если маски ещё нет: {"error":"no mask yet"}, статус - HTTP_500_INTERNAL_SERVER_ERROR
+
 ---------------------------------
