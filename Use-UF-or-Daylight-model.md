@@ -3,7 +3,7 @@
 
 ## Запросы (адрес хоста: https://code-backend.herokuapp.com/)
 
-### Разметить фотку с помощью ультрафиолетовой модели - /photo/{photo_id}/use_uf_model/{model_id}
+### Разметить фотку с помощью ультрафиолетовой модели - user/{user_id}/photo/{photo_id}/use_uf_model/{model_id}
 
 method: ```GET```
 
@@ -28,7 +28,7 @@ headers:
 ---------------------------------
 
 
-### Разметить фотку с помощью дневной модели - /photo/{photo_id}/use_day_model/{model_id}
+### Разметить фотку с помощью дневной модели - /user/{user_id}/photo/{photo_id}/use_uf_model/{model_id}
 
 method: ```GET```
 
