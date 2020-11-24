@@ -3,9 +3,9 @@
 
 ## Запросы (адрес хоста: https://code-backend.herokuapp.com/)
 
-### Обучить ультрафиолетовую модель на наборе масок - retrain_uf_model/{model_id}
+### Создать ультрафиолетовую модель на наборе масок из активной модели под именем name - user/{user_id}/create_non_default_UF_model/{name}
 
-method: ```PUT```
+method: ```GET```
 
 headers:
 
@@ -13,12 +13,6 @@ headers:
 |---------------|--------------------|
 | Authorization | Bearer ```token``` |
 
-
-body:
-
-| key           | value              |
-|---------------|--------------------|
-| masks | [mask_id_1, mask_id_2, ...] (id масок, на которых надо обучить модель)|
 
 Возращаемые данные: {"message":"model has successfully retrained"}, status=HTTP_200_OK
 
