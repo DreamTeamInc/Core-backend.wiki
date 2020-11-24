@@ -42,7 +42,7 @@ headers:
 
 ---------------------------------
 
-### Получить маску из запроса выше - /user/{user_id}/photo/{photo_id}/get_mask_from_daylight_mode/{model_id}/
+### Получить маску из запроса выше - /user/{user_id}/photo/{photo_id}/get_mask_from_daylight_model/{model_id}/
 
 method: ```GET```
 
