@@ -1,1 +1,1 @@
-Welcome to the Core-backend wiki!
+Документация API сервера для проекта Core-backend
